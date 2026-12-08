@@ -29,6 +29,7 @@ public class Calculations {
 	}
 	@Test(priority=1)
 	public void prototypewithaddition() {
+		//with addition
 		driver.findElement(firstnumber).sendKeys("32");
 		driver.findElement(secondnumber).sendKeys("4");
 		WebElement calcu=driver.findElement(selectoperation);
